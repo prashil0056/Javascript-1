@@ -1,0 +1,46 @@
+---Variables---
+
+-Variables are used to store information in JavaScript, like names, ages and numbers.
+
+There are three ways to create variables:
+1. let – Used when we want to change a value later.
+let age = 18;
+age = 19;
+
+2. const – Used when we don't want to reassign a value.
+const country = "India";
+
+3. var – The older way of creating variables.
+var name = "Prashil";
+name = "Rahul";
+
+
+---Data Types in JavaScript---
+
+there are 8 types of data types in JavaScript
+
+let name = "Prashil";        String
+let age = 18;                Number
+let big = 123456789n;        BigInt
+let isStudent = true;        Boolean
+let city;                    Undefined
+let address = null;          Null
+let id = Symbol("id");       Symbol
+let student = { name: "Sam" };  Object
+
+
+---Javascript Type Conversions---
+
+1. String() – Converts something into text.
+let age = 18;
+console.log(String(age)); // "18"
+
+2. Number() – Converts something into a number.
+let marks = "85";
+console.log(Number(marks)); // 85
+
+3. Boolean() – Gives true or false.
+let name = "Prashil";
+console.log(Boolean(name)); // true
+An empty string gives false:
+console.log(Boolean("")); // false
